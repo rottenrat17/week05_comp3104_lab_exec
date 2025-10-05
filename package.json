@@ -1,0 +1,9 @@
+{
+  "name": "week05_comp3104_lab_exec",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "https://yourusername.github.io/week05_comp3104_lab_exec",
+  "scripts": {
+    "test": "echo \"Error: no test specified\""
+  }
+}
